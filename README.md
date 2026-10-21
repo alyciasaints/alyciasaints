@@ -13,8 +13,6 @@
 
 <br><br>
 
-
-
 <br>
 
 `[ DEFEND THE SYSTEM. HUNT THE THREAT. FOLLOW THE EVIDENCE. ]`
