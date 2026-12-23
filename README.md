@@ -1,2 +1,2 @@
-<img width="500" height="279" alt="🌸✨ Nana Osaki" src="https://github.com/user-attachments/assets/d82fc567-b8c9-4fe1-9855-13a805a27f00" />
+<img width="500" height="280" alt="GIF from GIFER" src="https://github.com/user-attachments/assets/31d27638-544c-49f2-a7b5-a7df45f5f537" />
 
