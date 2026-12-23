@@ -1,2 +1,3 @@
-<img width="500" height="280" alt="GIF from GIFER" src="https://github.com/user-attachments/assets/31d27638-544c-49f2-a7b5-a7df45f5f537" />
-
+<p align="center">
+  <img src="Pixel_Jeff_README.gif" alt="Pixel art de um hacker encapuzado diante de vários monitores" width="800">
+</p>
