@@ -10,6 +10,3 @@
 
 </div>
 
-<div align="center">
-  <img src="./assets/alycia-hacker.jpg" width="100%" alt="Alycia Santos">
-</div>
