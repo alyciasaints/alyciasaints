@@ -1,3 +1,11 @@
 <div align="center">
-  <img src="assets/alycia-github-animation.gif" width="100%">
+
+  <h3>ALYCIA SANTOS</h3>
+
+  <p>
+    Cybersecurity | SOC Analyst | Blue Team
+  </p>
+
+  <img src="https://img.shields.io/badge/INFORMATION_SECURITY-111111?style=for-the-badge&logo=hackthebox&logoColor=white">
+
 </div>
