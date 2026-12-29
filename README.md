@@ -1,6 +1,6 @@
 <div align="center">
 
-  <h3>ALYCIA SANTOS</h3>
+  <h3>ALYCIA SAINTS</h3>
 
   <p>
     Cybersecurity | SOC Analyst | Blue Team
